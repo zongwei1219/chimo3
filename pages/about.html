@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>關於我們 - Chimo 早餐店</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/about.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo"><a href="../index.jsp">Chimo Breakfast</a></div>
+        <ul class="menu">
+            <li><a href="../index.jsp">首頁</a></li>
+            <li><a href="products.jsp">美味菜單</a></li>
+            <li><a href="about.jsp" class="active">關於我們</a></li>
+        </ul>
+        <div class="user-actions">
+            <a href="cart.jsp" class="cart-btn">購物車 (<span id="cart-count">0</span>)</a>
+            <a href="login.jsp" id="login-btn">登入/註冊</a>
+            <a href="profile.jsp" id="profile-btn" style="display:none;">會員中心</a>
+        </div>
+    </nav>
+
+    <div class="container about-container">
+        <section class="brand-story">
+            <h1>關於 Chimo 早餐</h1>
+            <p>Chimo 致力於提供最活力的早晨時光。我們堅持使用新鮮食材，搭配獨家研發的醬料，讓每一口都充滿驚喜。</p>
+        </section>
+
+        <section class="team-section">
+            <h2>開發團隊</h2>
+            <div class="team-grid">
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member1.jpg" alt="組員A" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>黃楙登</h3>
+                    <p class="role">分工比例：40%</p>
+                    <ul class="tasks">
+                        <li>專案架構規劃</li>
+                        <li>首頁與輪播牆開發</li>
+                        <li>商品資料庫設計</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>這次專案讓我學會了如何使用 LocalStorage 模擬後端資料，雖然過程辛苦，但看到成品很有成就感。</p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member2.jpg" alt="組員B" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>李小華</h3>
+                    <p class="role">分工比例：30%</p>
+                    <ul class="tasks">
+                        <li>購物車功能實作</li>
+                        <li>會員登入系統</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>JavaScript 的邏輯判斷比想像中複雜，特別是購物車的計算，Debug 了很久終於成功。</p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member3.jpg" alt="組員C" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>陳大文</h3>
+                    <p class="role">分工比例：30%</p>
+                    <ul class="tasks">
+                        <li>頁面 CSS 美化</li>
+                        <li>響應式排版 (RWD)</li>
+                        <li>商品詳細頁製作</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>負責 CSS 讓我對 Flexbox 和 Grid 有了更深的認識，把網站變漂亮的過程很有趣。</p>
+                    </div>
+                </div>
+                
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member4.jpg" alt="組員C" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>ZZZ</h3>
+                    <p class="role">分工比例：30%</p>
+                    <ul class="tasks">
+                        <li>頁面 CSS 美化</li>
+                        <li>響應式排版 (RWD)</li>
+                        <li>商品詳細頁製作</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>負責 CSS 讓我對 Flexbox 和 Grid 有了更深的認識，把網站變漂亮的過程很有趣。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h2>店鋪位置</h2>
+            <p>地址：桃園市中壢區中北路200號 (中原大學)</p>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.249036734685!2d121.24076231500466!3d24.95763598399564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3468221447a0f021%3A0x2b86d2650bb8bcff!2z5Lit5Yf\_5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1672323232323!5m2!1szh-TW!2stw" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
